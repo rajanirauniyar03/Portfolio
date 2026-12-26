@@ -892,13 +892,6 @@ export function PortfolioApp() {
               >
                 {PROFILE.email}
               </a>
-              <span className="mx-2 opacity-40">·</span>
-              <a
-                href={PROFILE.phoneHref}
-                className="transition-colors hover:text-[var(--text)]"
-              >
-                {PROFILE.phone}
-              </a>
             </p>
           </footer>
         </main>
