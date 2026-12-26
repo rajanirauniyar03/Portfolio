@@ -94,8 +94,8 @@ export const PROFILE = {
    * Add your verified profile URLs here when ready.
    * Any non-null URL automatically activates external link buttons across the site.
    */
-  githubUrl: null as string | null,
-  linkedinUrl: null as string | null,
+  githubUrl: "https://github.com/rajanirauniyar03" as string | null,
+  linkedinUrl: "https://www.linkedin.com/in/rajani-rauniyar-88031b426/" as string | null,
   locationPath: "Balkhu, Nepal → GTU, Gujarat",
   graduationWindow: "2023 – 2027",
   summary:
