@@ -17,7 +17,6 @@ import {
   Layers,
   Mail,
   Moon,
-  Phone,
   Server,
   Sun,
   Terminal,
@@ -547,19 +546,6 @@ export function PortfolioApp() {
                 )}
                 <span>{copiedEmail ? "Copied!" : "Email"}</span>
               </button>
-
-              <a
-                href={PROFILE.phoneHref}
-                className="inline-flex items-center gap-1.5 rounded-md border px-3.5 py-2 text-[13px] font-medium transition-colors hover:border-[var(--border-strong)]"
-                style={{
-                  borderColor: "var(--border)",
-                  backgroundColor: "var(--surface)",
-                  color: "var(--text)",
-                }}
-              >
-                <Phone className="h-3.5 w-3.5 opacity-75" />
-                Call
-              </a>
             </div>
           </section>
 
